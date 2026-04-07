@@ -1,0 +1,41 @@
+# O que é e como usar o Margin, Padding e Border
+
+## Margin
+
+- A  representa o espaço externo ao redor de um elemento, sendo responsável por separar esse elemento dos demais na página. Ela não faz parte da área visível do elemento e não possui cor, funcionando apenas como espaçamento.
+
+###  Como usar
+
+- A margin deve ser utilizada quando há necessidade de criar distância entre elementos, organizando melhor o layout e evitando que fiquem muito próximos.
+
+-Exemplo
+
+**margin: 20px;**
+
+# Padding
+
+- O padding é uma propriedade do CSS que define o espaço interno de um elemento, ou seja, a distância entre o conteúdo e a borda da caixa. Ele faz parte do modelo de caixa (Box Model) e influencia diretamente no tamanho e na organização visual dos elementos em uma página. Diferente da margin, o padding está dentro da área visível do elemento e acompanha a cor de fundo.
+
+### Como usar
+- O padding é uma propriedade do CSS que define o espaço interno de um elemento, ou seja, a distância entre o conteúdo e a borda. Ele é utilizado para melhorar a organização e a legibilidade, evitando que o conteúdo fique colado nas bordas. Diferente da margin, o padding atua dentro do elemento.
+
+-Exemplo
+
+**padding: 20px**
+
+# Border
+
+A border é uma propriedade do CSS que define a borda de um elemento, ou seja, o contorno que envolve o conteúdo e o padding.
+
+Ela é utilizada para destacar, separar ou delimitar visualmente um elemento na página. A border faz parte do modelo de caixa (Box Model) e influencia no tamanho total do elemento. Pode ser personalizada em espessura, estilo e cor, permitindo maior controle sobre a aparência dos elementos.
+
+###  Como usar
+
+A border é utilizada para criar uma borda ao redor de um elemento, servindo para destacar ou separar conteúdos na página. Basta definir a espessura, o estilo e a cor da borda.
+
+-Exemplo
+
+**border: 2px solid black;**
+
+
+
